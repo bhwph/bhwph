@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday)
- - [The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom &lpar;Christian Davies/Financial Times&rpar;](https://www.techmeme.com/261128/p7#a261128p7)
- - [Police reportedly turn water cannons on protesters outside Meta offices in India](https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices)<!-- TECH:END -->
+ - [India&#39;s free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch &lpar;Simon Sharwood/The Register&rpar;](https://www.techmeme.com/261128/p13#a261128p13)
+ - [UK&#39;s Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised &lpar;Nadeem Badshah/The Guardian&rpar;](https://www.techmeme.com/261128/p12#a261128p12)
+ - [Frontier LLMs&#39; code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive &lpar;Simon Willison/Simon Willison&#39;s Weblog&rpar;](https://www.techmeme.com/261128/p11#a261128p11)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
