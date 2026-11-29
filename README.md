@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [A guy asked her to say the letter A a hundred times.](http://9gag.com/gag/aGLYq75)
- - 😝 [Dont put your D in crazy.](http://9gag.com/gag/aLLRVy6)
- - 👉 [We don&#39;t have a gun problem](http://9gag.com/gag/aLLR3mV)<!-- MEMES:END -->
+ - 6️⃣ [I hate Russia, and I support Ukraine. But...](http://9gag.com/gag/aBZRzvZ)
+ - 😝 [Guy knows](http://9gag.com/gag/aO2KOW3)
+ - 👉 [Dont put your D in crazy.](http://9gag.com/gag/aLLRVy6)<!-- MEMES:END -->
 
 --- 
 
