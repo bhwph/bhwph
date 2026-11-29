@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [Dont put your D in crazy.](http://9gag.com/gag/aLLRVy6)
- - 😝 [Anyone remember her?](http://9gag.com/gag/az5gv4K)
- - 👉 [The Audacity of This B*tch is unparalleled! Seriously hoe?](http://9gag.com/gag/a6DmeM2)<!-- MEMES:END -->
+ - 6️⃣ [A guy asked her to say the letter A a hundred times.](http://9gag.com/gag/aGLYq75)
+ - 😝 [Dont put your D in crazy.](http://9gag.com/gag/aLLRVy6)
+ - 👉 [We don&#39;t have a gun problem](http://9gag.com/gag/aLLR3mV)<!-- MEMES:END -->
 
 --- 
 
