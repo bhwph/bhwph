@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple&#39;s 1TB M6 MacBook Pro plunges to $1,599, save $420 on Cyber Monday](https://appleinsider.com/articles/26/11/30/apples-1tb-m6-macbook-pro-plunges-to-1599-save-420-on-cyber-monday?utm_source=rss)
- - [Samsung could be preparing an AI makeover for Good Lock, starting with the Quick Panel](https://www.androidauthority.com/samsung-good-lock-ai-quick-panel-3741104/)
- - [Amazon&#39;s $599 MacBook Neo deal ends on Cyber Monday](https://appleinsider.com/articles/26/11/30/amazons-599-macbook-neo-deal-ends-on-cyber-monday?utm_source=rss)<!-- TECH:END -->
+ - [Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chinese remote access &lpar;The Information&rpar;](https://www.techmeme.com/261130/p43#a261130p43)
+ - [These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs](https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer)
+ - [Samsung’s Galaxy Tab S10 FE drops to $349.99, S Pen included](https://www.androidauthority.com/galaxy-tab-s10-fe-cyber-monday-deal-3741432/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
