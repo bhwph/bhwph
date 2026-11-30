@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday](https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale)
- - [Cyber Monday MacBook Pro deals start at $1,749, save up to $800](https://appleinsider.com/articles/26/11/29/cyber-monday-macbook-pro-deals-start-at-1749-save-up-to-800?utm_source=rss)
- - [The 31+ Very Best Amazon Black Friday Deals &lpar;2026&rpar;: Up to 50% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)<!-- TECH:END -->
+ - [Apple&#39;s 1TB M6 MacBook Pro plunges to $1,599, save $420 on Cyber Monday](https://appleinsider.com/articles/26/11/30/apples-1tb-m6-macbook-pro-plunges-to-1599-save-420-on-cyber-monday?utm_source=rss)
+ - [Samsung could be preparing an AI makeover for Good Lock, starting with the Quick Panel](https://www.androidauthority.com/samsung-good-lock-ai-quick-panel-3741104/)
+ - [Amazon&#39;s $599 MacBook Neo deal ends on Cyber Monday](https://appleinsider.com/articles/26/11/30/amazons-599-macbook-neo-deal-ends-on-cyber-monday?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
