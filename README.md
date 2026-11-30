@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [I hate Russia, and I support Ukraine. But...](http://9gag.com/gag/aBZRzvZ)
- - 😝 [Guy knows](http://9gag.com/gag/aO2KOW3)
- - 👉 [Dont put your D in crazy.](http://9gag.com/gag/aLLRVy6)<!-- MEMES:END -->
+ - 6️⃣ [A grown woman](http://9gag.com/gag/a8ALNB6)
+ - 😝 [That&#39;s a good movie](http://9gag.com/gag/a8ALNDe)
+ - 👉 [So dumb](http://9gag.com/gag/aBZR5K2)<!-- MEMES:END -->
 
 --- 
 
