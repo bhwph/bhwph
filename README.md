@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [The Chronicles of Diarrhea](http://9gag.com/gag/aWpQ5zZ)
- - 😝 [Questioning his entire existence](http://9gag.com/gag/aMd25pP)
- - 👉 [Be honest guys](http://9gag.com/gag/aZnb5RQ)<!-- MEMES:END -->
+ - 6️⃣ [In the hand](http://9gag.com/gag/aAQR9Ag)
+ - 😝 [What did she just do?](http://9gag.com/gag/aO2KWOM)
+ - 👉 [Effort to save from bullying](http://9gag.com/gag/aVgz6rK)<!-- MEMES:END -->
 
 --- 
 
