@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chinese remote access &lpar;The Information&rpar;](https://www.techmeme.com/261130/p43#a261130p43)
- - [These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs](https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer)
- - [Samsung’s Galaxy Tab S10 FE drops to $349.99, S Pen included](https://www.androidauthority.com/galaxy-tab-s10-fe-cyber-monday-deal-3741432/)<!-- TECH:END -->
+ - [Apple Battersea towers will be lit up again by locals with iPads](https://appleinsider.com/articles/26/12/01/apple-battersea-towers-will-be-lit-up-again-by-locals-with-ipads?utm_source=rss)
+ - [Baidu&#39;s new AI marketplace Token Exchange no longer lists OpenAI and Google models, after a reporter&#39;s inquiries; OpenAI confirms the listings were unauthorized &lpar;J.D. Capelouto/Semafor&rpar;](https://www.techmeme.com/261201/p19#a261201p19)
+ - [Pocket Native lets you port 3DS games to Android, cheap Linux handhelds](https://www.androidauthority.com/pocket-native-recompile-3ds-games-on-android-3741674/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
