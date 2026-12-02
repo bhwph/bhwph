@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [In the hand](http://9gag.com/gag/aAQR9Ag)
- - 😝 [What did she just do?](http://9gag.com/gag/aO2KWOM)
- - 👉 [Effort to save from bullying](http://9gag.com/gag/aVgz6rK)<!-- MEMES:END -->
+ - 6️⃣ [What did she just do?](http://9gag.com/gag/aO2KWOM)
+ - 😝 [The human . In police](http://9gag.com/gag/ae4j8Ob)
+ - 👉 [Congrats Spain](http://9gag.com/gag/aAQR8K2)<!-- MEMES:END -->
 
 --- 
 
