@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple Battersea towers will be lit up again by locals with iPads](https://appleinsider.com/articles/26/12/01/apple-battersea-towers-will-be-lit-up-again-by-locals-with-ipads?utm_source=rss)
- - [Baidu&#39;s new AI marketplace Token Exchange no longer lists OpenAI and Google models, after a reporter&#39;s inquiries; OpenAI confirms the listings were unauthorized &lpar;J.D. Capelouto/Semafor&rpar;](https://www.techmeme.com/261201/p19#a261201p19)
- - [Pocket Native lets you port 3DS games to Android, cheap Linux handhelds](https://www.androidauthority.com/pocket-native-recompile-3ds-games-on-android-3741674/)<!-- TECH:END -->
+ - [HomeView&#39;s split audio architecture also uses an accelerometer](https://appleinsider.com/articles/26/12/02/homeviews-split-audio-architecture-also-uses-an-accelerometer?utm_source=rss)
+ - [Uber and Hyundai-owned Motional launch their first fully driverless commercial taxi service in Las Vegas using Hyundai Ioniq 5 EVs available via the Uber app &lpar;Jack Ewing/New York Times&rpar;](https://www.techmeme.com/261202/p15#a261202p15)
+ - [Spotify rolls out Wrapped 2026, adding specialized versions for artists, creators, and others, Audio Twins, Time Machine, artist &quot;trading cards&quot;, and more &lpar;Sarah Perez/TechCrunch&rpar;](https://www.techmeme.com/261202/p14#a261202p14)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
