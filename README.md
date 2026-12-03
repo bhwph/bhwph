@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [HomeView&#39;s split audio architecture also uses an accelerometer](https://appleinsider.com/articles/26/12/02/homeviews-split-audio-architecture-also-uses-an-accelerometer?utm_source=rss)
- - [Uber and Hyundai-owned Motional launch their first fully driverless commercial taxi service in Las Vegas using Hyundai Ioniq 5 EVs available via the Uber app &lpar;Jack Ewing/New York Times&rpar;](https://www.techmeme.com/261202/p15#a261202p15)
- - [Spotify rolls out Wrapped 2026, adding specialized versions for artists, creators, and others, Audio Twins, Time Machine, artist &quot;trading cards&quot;, and more &lpar;Sarah Perez/TechCrunch&rpar;](https://www.techmeme.com/261202/p14#a261202p14)<!-- TECH:END -->
+ - [Google is rethinking how Circle to Search handles screenshots](https://www.androidauthority.com/circle-to-search-screenshot-shortcut-3742707/)
+ - [YouTube TV raises its base plan to $89.99 per month](https://www.androidauthority.com/youtube-tv-base-plan-price-hike-3742750/)
+ - [Meta CTO Andrew Bosworth says Meta envisions a &quot;constellation&quot; of devices as part of an overhaul centered on Muse and is open to developing a phone-like device &lpar;Mark Gurman/Bloomberg&rpar;](https://www.techmeme.com/261203/p50#a261203p50)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
