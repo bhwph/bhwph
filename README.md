@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Google is rethinking how Circle to Search handles screenshots](https://www.androidauthority.com/circle-to-search-screenshot-shortcut-3742707/)
- - [YouTube TV raises its base plan to $89.99 per month](https://www.androidauthority.com/youtube-tv-base-plan-price-hike-3742750/)
- - [Meta CTO Andrew Bosworth says Meta envisions a &quot;constellation&quot; of devices as part of an overhaul centered on Muse and is open to developing a phone-like device &lpar;Mark Gurman/Bloomberg&rpar;](https://www.techmeme.com/261203/p50#a261203p50)<!-- TECH:END -->
+ - [The US says it is &quot;concerned&quot; with the UK&#39;s proposal to extend the BBC license fee to streaming users, as it discriminates against US companies and hurts users &lpar;The Times&rpar;](https://www.techmeme.com/261204/p9#a261204p9)
+ - [iPhone Duo one-month review: Apple got it wrong](https://appleinsider.com/articles/26/12/04/iphone-duo-one-month-review-apple-got-it-wrong?utm_source=rss)
+ - [BBC iPlayer finally goes 4K](https://appleinsider.com/articles/26/12/04/bbc-iplayer-finally-goes-4k?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
