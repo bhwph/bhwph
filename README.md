@@ -134,8 +134,8 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [Maybe](http://9gag.com/gag/aK1wRdW)
- - 😝 [The Susquehanna](http://9gag.com/gag/a9zboZo)
+ - 6️⃣ [University of the West of England is now the first in Britain to segregate men and women in classroom. The future looks bright for England education.](http://9gag.com/gag/aj7YoOg)
+ - 😝 [Santa is early this year](http://9gag.com/gag/aGLYWGw)
  - 👉 [Maybe](http://9gag.com/gag/aK1wRdW)<!-- MEMES:END -->
 
 --- 
