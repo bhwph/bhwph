@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The US says it is &quot;concerned&quot; with the UK&#39;s proposal to extend the BBC license fee to streaming users, as it discriminates against US companies and hurts users &lpar;The Times&rpar;](https://www.techmeme.com/261204/p9#a261204p9)
- - [iPhone Duo one-month review: Apple got it wrong](https://appleinsider.com/articles/26/12/04/iphone-duo-one-month-review-apple-got-it-wrong?utm_source=rss)
- - [BBC iPlayer finally goes 4K](https://appleinsider.com/articles/26/12/04/bbc-iplayer-finally-goes-4k?utm_source=rss)<!-- TECH:END -->
+ - [Sony Has Preorders for Refurbished PS5 Slim Consoles Just in Time for the Holidays](https://www.cnet.com/tech/gaming/sony-refurbished-ps5-slim-preorders/)
+ - [Google AI Ultra users cry foul over 40% cut to usage limits](https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/)
+ - [TSMC Arizona fab is supplying 100 million chips in a year for Apple](https://appleinsider.com/articles/26/12/04/tsmc-arizona-fab-is-supplying-100-million-chips-in-a-year-for-apple?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
