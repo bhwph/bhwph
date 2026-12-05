@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sony Has Preorders for Refurbished PS5 Slim Consoles Just in Time for the Holidays](https://www.cnet.com/tech/gaming/sony-refurbished-ps5-slim-preorders/)
- - [Google AI Ultra users cry foul over 40% cut to usage limits](https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/)
- - [TSMC Arizona fab is supplying 100 million chips in a year for Apple](https://appleinsider.com/articles/26/12/04/tsmc-arizona-fab-is-supplying-100-million-chips-in-a-year-for-apple?utm_source=rss)<!-- TECH:END -->
+ - [Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process &lpar;Zack Whittaker/TechCrunch&rpar;](https://www.techmeme.com/261204/p49#a261204p49)
+ - [Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president &lpar;Alicia Diaz/Bloomberg&rpar;](https://www.techmeme.com/261204/p48#a261204p48)
+ - [Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 &lpar;Abner Li/9to5Google&rpar;](https://www.techmeme.com/261204/p47#a261204p47)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
