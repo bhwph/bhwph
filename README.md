@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process &lpar;Zack Whittaker/TechCrunch&rpar;](https://www.techmeme.com/261204/p49#a261204p49)
- - [Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president &lpar;Alicia Diaz/Bloomberg&rpar;](https://www.techmeme.com/261204/p48#a261204p48)
- - [Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 &lpar;Abner Li/9to5Google&rpar;](https://www.techmeme.com/261204/p47#a261204p47)<!-- TECH:END -->
+ - [The head of MI6 calls for &quot;crisis hotlines&quot; between the West and China on AI and says the world should prepare for &quot;a period of broad, complex cyber disruption&quot; &lpar;Alex Wickham/Bloomberg&rpar;](https://www.techmeme.com/261205/p10#a261205p10)
+ - [Hallmark’s PlayStation ornament is a great console replica for just $20](https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale)
+ - [As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps &lpar;Jeanna Smialek/New York Times&rpar;](https://www.techmeme.com/261205/p9#a261205p9)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
