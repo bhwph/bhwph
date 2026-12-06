@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% &lpar;Bloomberg&rpar;](https://www.techmeme.com/261205/p15#a261205p15)
- - [Apple supplier Micron confirms it&#39;s not making mobile NAND storage anymore](https://appleinsider.com/articles/26/12/05/micron-confirms-its-not-making-mobile-nand-storage-anymore?utm_source=rss)
- - [Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew &lpar;The Information&rpar;](https://www.techmeme.com/261205/p14#a261205p14)<!-- TECH:END -->
+ - [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)
+ - [Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI&#39;s device is built around Dots &lpar;Mark Gurman/Bloomberg&rpar;](https://www.techmeme.com/261206/p7#a261206p7)
+ - [Apple tried mushroom fibers to make a leather-substitute TechWoven replacement](https://appleinsider.com/articles/26/12/06/apple-tried-mushroom-fibers-to-make-a-leather-substitute-techwoven-replacement?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
