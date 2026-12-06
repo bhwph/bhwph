@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [First this then HIMARS on Kursk xD](http://9gag.com/gag/aXL08mV)
- - 😝 [Bold move, son.](http://9gag.com/gag/a0o8ARB)
- - 👉 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)<!-- MEMES:END -->
+ - 6️⃣ [So basically](http://9gag.com/gag/aBZRDAP)
+ - 😝 [Reset? how?](http://9gag.com/gag/aj7Y2oq)
+ - 👉 [We are going to die in a horrible way.](http://9gag.com/gag/aj7YbMp)<!-- MEMES:END -->
 
 --- 
 
