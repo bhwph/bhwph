@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The head of MI6 calls for &quot;crisis hotlines&quot; between the West and China on AI and says the world should prepare for &quot;a period of broad, complex cyber disruption&quot; &lpar;Alex Wickham/Bloomberg&rpar;](https://www.techmeme.com/261205/p10#a261205p10)
- - [Hallmark’s PlayStation ornament is a great console replica for just $20](https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale)
- - [As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps &lpar;Jeanna Smialek/New York Times&rpar;](https://www.techmeme.com/261205/p9#a261205p9)<!-- TECH:END -->
+ - [Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% &lpar;Bloomberg&rpar;](https://www.techmeme.com/261205/p15#a261205p15)
+ - [Apple supplier Micron confirms it&#39;s not making mobile NAND storage anymore](https://appleinsider.com/articles/26/12/05/micron-confirms-its-not-making-mobile-nand-storage-anymore?utm_source=rss)
+ - [Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew &lpar;The Information&rpar;](https://www.techmeme.com/261205/p14#a261205p14)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
