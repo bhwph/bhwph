@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Analysis: SoftBank&#39;s credit risk hits its highest level since 2009 as OpenAI&#39;s slowing revenue growth raises concerns about its ability to recoup big AI bets &lpar;Takahiko Hyuga/Bloomberg&rpar;](https://www.techmeme.com/261207/p2#a261207p2)
- - [Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation if a practical threat emerges; Strategy&#39;s stock fell ~20% in a week &lpar;Jason Shubnell/The Block&rpar;](https://www.techmeme.com/261207/p1#a261207p1)
- - [Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation &lpar;Nick Lichtenberg/Fortune&rpar;](https://www.techmeme.com/261206/p22#a261206p22)<!-- TECH:END -->
+ - [The Fitbit Edge will now automatically turn off its screen when you’re asleep](https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update)
+ - [Reddit’s teen crackdown expands to users everywhere](https://www.androidauthority.com/reddit-age-check-expands-globally-3743646/)
+ - [Duolingo’s Year in Review Is Here, but the Fun Was Lost in Translation](https://www.cnet.com/tech/services-and-software/duolingo-year-in-review-2026/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
