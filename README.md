@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)
- - [Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI&#39;s device is built around Dots &lpar;Mark Gurman/Bloomberg&rpar;](https://www.techmeme.com/261206/p7#a261206p7)
- - [Apple tried mushroom fibers to make a leather-substitute TechWoven replacement](https://appleinsider.com/articles/26/12/06/apple-tried-mushroom-fibers-to-make-a-leather-substitute-techwoven-replacement?utm_source=rss)<!-- TECH:END -->
+ - [Analysis: SoftBank&#39;s credit risk hits its highest level since 2009 as OpenAI&#39;s slowing revenue growth raises concerns about its ability to recoup big AI bets &lpar;Takahiko Hyuga/Bloomberg&rpar;](https://www.techmeme.com/261207/p2#a261207p2)
+ - [Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation if a practical threat emerges; Strategy&#39;s stock fell ~20% in a week &lpar;Jason Shubnell/The Block&rpar;](https://www.techmeme.com/261207/p1#a261207p1)
+ - [Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation &lpar;Nick Lichtenberg/Fortune&rpar;](https://www.techmeme.com/261206/p22#a261206p22)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
