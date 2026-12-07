@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [So basically](http://9gag.com/gag/aBZRDAP)
- - 😝 [Reset? how?](http://9gag.com/gag/aj7Y2oq)
- - 👉 [We are going to die in a horrible way.](http://9gag.com/gag/aj7YbMp)<!-- MEMES:END -->
+ - 6️⃣ [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
+ - 😝 [The Houthis struck the Faisaliah Tower in Riyadh.](http://9gag.com/gag/a0o9v3Q)
+ - 👉 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)<!-- MEMES:END -->
 
 --- 
 
