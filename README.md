@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
- - 😝 [The Houthis struck the Faisaliah Tower in Riyadh.](http://9gag.com/gag/a0o9v3Q)
- - 👉 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)<!-- MEMES:END -->
+ - 6️⃣ [Collectors went extinct or what?](http://9gag.com/gag/abe553X)
+ - 😝 [Handle this](http://9gag.com/gag/aVgOzAO)
+ - 👉 [Same](http://9gag.com/gag/a8AWLp3)<!-- MEMES:END -->
 
 --- 
 
