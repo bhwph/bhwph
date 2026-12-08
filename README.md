@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [Collectors went extinct or what?](http://9gag.com/gag/abe553X)
- - 😝 [Handle this](http://9gag.com/gag/aVgOzAO)
- - 👉 [Same](http://9gag.com/gag/a8AWLp3)<!-- MEMES:END -->
+ - 6️⃣ [Your child is affecting the climate](http://9gag.com/gag/aD700Zd)
+ - 😝 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
+ - 👉 [Your child is affecting the climate](http://9gag.com/gag/aD700Zd)<!-- MEMES:END -->
 
 --- 
 
