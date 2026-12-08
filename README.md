@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The Fitbit Edge will now automatically turn off its screen when you’re asleep](https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update)
- - [Reddit’s teen crackdown expands to users everywhere](https://www.androidauthority.com/reddit-age-check-expands-globally-3743646/)
- - [Duolingo’s Year in Review Is Here, but the Fun Was Lost in Translation](https://www.cnet.com/tech/services-and-software/duolingo-year-in-review-2026/)<!-- TECH:END -->
+ - [An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing](https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/)
+ - [The entire Galaxy S27 series just got listed online, revealing a key Plus downgrade](https://www.androidauthority.com/samsung-galaxy-s27-series-fcc-3743812/)
+ - [Google officially ends software support for the Pixel 6 and Pixel 6 Pro](https://www.androidauthority.com/google-pixel-6-pro-end-of-software-support-3743885/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
