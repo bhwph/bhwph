@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The House&#39;s annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act &lpar;Bloomberg&rpar;](https://www.techmeme.com/261208/p66#a261208p66)
- - [Apple services outage impacts Apple Music, Apple TV &amp; App Store](https://appleinsider.com/articles/26/12/09/apple-services-outage-impacts-apple-music-apple-tv-app-store?utm_source=rss)
- - [Inside OpenAI&#39;s effort to stop rogue AI agents in training, including an automated &quot;Control Room&quot; that halts runs on its own if engineers are slow to respond &lpar;Cade Metz/New York Times&rpar;](https://www.techmeme.com/261208/p65#a261208p65)<!-- TECH:END -->
+ - [Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal](https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/)
+ - [Nvidia 8-K: Jensen Huang&#39;s salary is cut to $1 through FY 2028 and four execs get $15M each in stock; Colette Kress gets $20M more for her interim CEO stint &lpar;Russell Brandom/TechCrunch&rpar;](https://www.techmeme.com/261209/p49#a261209p49)
+ - [10-Q: Nvidia discloses SEC, DOJ, Commerce, and multiple state probes into matters including Megaspeed, export controls, Huang&#39;s affairs, and board decisions &lpar;Kif Leswing/CNBC&rpar;](https://www.techmeme.com/261209/p48#a261209p48)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
