@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing](https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/)
- - [The entire Galaxy S27 series just got listed online, revealing a key Plus downgrade](https://www.androidauthority.com/samsung-galaxy-s27-series-fcc-3743812/)
- - [Google officially ends software support for the Pixel 6 and Pixel 6 Pro](https://www.androidauthority.com/google-pixel-6-pro-end-of-software-support-3743885/)<!-- TECH:END -->
+ - [The House&#39;s annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act &lpar;Bloomberg&rpar;](https://www.techmeme.com/261208/p66#a261208p66)
+ - [Apple services outage impacts Apple Music, Apple TV &amp; App Store](https://appleinsider.com/articles/26/12/09/apple-services-outage-impacts-apple-music-apple-tv-app-store?utm_source=rss)
+ - [Inside OpenAI&#39;s effort to stop rogue AI agents in training, including an automated &quot;Control Room&quot; that halts runs on its own if engineers are slow to respond &lpar;Cade Metz/New York Times&rpar;](https://www.techmeme.com/261208/p65#a261208p65)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
