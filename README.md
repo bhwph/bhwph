@@ -136,7 +136,7 @@ while(dev.isCoding() && dev.isStuck())
 <!-- MEMES:START -->
  - 6️⃣ [That was not a microdose](http://9gag.com/gag/anOYXMz)
  - 😝 [He did ask her several times](http://9gag.com/gag/aK1zgeb)
- - 👉 [Where are you guys from?](http://9gag.com/gag/amWXL5V)<!-- MEMES:END -->
+ - 👉 [That was not a microdose](http://9gag.com/gag/anOYXMz)<!-- MEMES:END -->
 
 --- 
 
