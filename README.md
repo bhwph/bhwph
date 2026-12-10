@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal](https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/)
- - [Nvidia 8-K: Jensen Huang&#39;s salary is cut to $1 through FY 2028 and four execs get $15M each in stock; Colette Kress gets $20M more for her interim CEO stint &lpar;Russell Brandom/TechCrunch&rpar;](https://www.techmeme.com/261209/p49#a261209p49)
- - [10-Q: Nvidia discloses SEC, DOJ, Commerce, and multiple state probes into matters including Megaspeed, export controls, Huang&#39;s affairs, and board decisions &lpar;Kif Leswing/CNBC&rpar;](https://www.techmeme.com/261209/p48#a261209p48)<!-- TECH:END -->
+ - [Tacit Labs, which aims to enable autonomous &quot;zero-person biotech&quot; drug development pipelines using AI agents, raised a $48M Series A led by Sequoia and a16z &lpar;Morgan Chittum/Fortune&rpar;](https://www.techmeme.com/261210/p19#a261210p19)
+ - [OpenAI and Anthropic each commit $100M to anchor the $240M San Francisco Housing Catalyst Fund, aiming to boost construction, as the AI boom fuels a rent surge &lpar;Jim Carlton/Wall Street Journal&rpar;](https://www.techmeme.com/261210/p18#a261210p18)
+ - [US House Rep. Jamie Raskin says ShinyHunters&#39; FBI breach in September compromised 100K+ people&#39;s data, including security clearance details for federal judges &lpar;Dustin Volz/New York Times&rpar;](https://www.techmeme.com/261210/p17#a261210p17)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
