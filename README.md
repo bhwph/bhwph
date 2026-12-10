@@ -134,8 +134,8 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [That was not a microdose](http://9gag.com/gag/anOYXMz)
- - 😝 [He did ask her several times](http://9gag.com/gag/aK1zgeb)
+ - 6️⃣ [It would be really annoying to see this shit appearing in the comment section.](http://9gag.com/gag/aMd1QKW)
+ - 😝 [That was not a microdose](http://9gag.com/gag/anOYXMz)
  - 👉 [That was not a microdose](http://9gag.com/gag/anOYXMz)<!-- MEMES:END -->
 
 --- 
