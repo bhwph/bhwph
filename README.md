@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Tacit Labs, which aims to enable autonomous &quot;zero-person biotech&quot; drug development pipelines using AI agents, raised a $48M Series A led by Sequoia and a16z &lpar;Morgan Chittum/Fortune&rpar;](https://www.techmeme.com/261210/p19#a261210p19)
- - [OpenAI and Anthropic each commit $100M to anchor the $240M San Francisco Housing Catalyst Fund, aiming to boost construction, as the AI boom fuels a rent surge &lpar;Jim Carlton/Wall Street Journal&rpar;](https://www.techmeme.com/261210/p18#a261210p18)
- - [US House Rep. Jamie Raskin says ShinyHunters&#39; FBI breach in September compromised 100K+ people&#39;s data, including security clearance details for federal judges &lpar;Dustin Volz/New York Times&rpar;](https://www.techmeme.com/261210/p17#a261210p17)<!-- TECH:END -->
+ - [A look at growing data center protests in India, threatening $200B+ in planned investments by the Ambani and Adani families, Google, Amazon, and others &lpar;Bloomberg&rpar;](https://www.techmeme.com/261211/p2#a261211p2)
+ - [Strava’s 2026 Year in Sport turns your workouts into head-to-head contests and collectible cards](https://www.androidauthority.com/strava-year-in-sport-2026-3745454/)
+ - [Xiaomi 18 packs a 7,250mAh battery and two 200MP cameras into a 6.4-inch phone](https://www.androidauthority.com/xiaomi-18-launch-3745460/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
