@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [It would be really annoying to see this shit appearing in the comment section.](http://9gag.com/gag/aMd1QKW)
- - 😝 [That was not a microdose](http://9gag.com/gag/anOYXMz)
- - 👉 [That was not a microdose](http://9gag.com/gag/anOYXMz)<!-- MEMES:END -->
+ - 6️⃣ [Foreigner didn&#39;t understand the rule of UK.](http://9gag.com/gag/a6DwyXN)
+ - 😝 [Kevin was definitely a psychopath](http://9gag.com/gag/aD70m3B)
+ - 👉 [Kevin was definitely a psychopath](http://9gag.com/gag/aD70m3B)<!-- MEMES:END -->
 
 --- 
 
