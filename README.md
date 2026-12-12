@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [A look at growing data center protests in India, threatening $200B+ in planned investments by the Ambani and Adani families, Google, Amazon, and others &lpar;Bloomberg&rpar;](https://www.techmeme.com/261211/p2#a261211p2)
- - [Strava’s 2026 Year in Sport turns your workouts into head-to-head contests and collectible cards](https://www.androidauthority.com/strava-year-in-sport-2026-3745454/)
- - [Xiaomi 18 packs a 7,250mAh battery and two 200MP cameras into a 6.4-inch phone](https://www.androidauthority.com/xiaomi-18-launch-3745460/)<!-- TECH:END -->
+ - [Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government&#39;s approach to incident response &lpar;Eric Geller/Cybersecurity Dive&rpar;](https://www.techmeme.com/261211/p39#a261211p39)
+ - [Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261211/p38#a261211p38)
+ - [DHS inspector general finds CISA didn&#39;t do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable &lpar;Lindsey Wilkinson/FedScoop&rpar;](https://www.techmeme.com/261211/p37#a261211p37)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
