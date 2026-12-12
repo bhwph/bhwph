@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [Foreigner didn&#39;t understand the rule of UK.](http://9gag.com/gag/a6DwyXN)
- - 😝 [Kevin was definitely a psychopath](http://9gag.com/gag/aD70m3B)
- - 👉 [Kevin was definitely a psychopath](http://9gag.com/gag/aD70m3B)<!-- MEMES:END -->
+ - 6️⃣ [Does anyone know what are those \u201efood\u201d items?](http://9gag.com/gag/arWpNYX)
+ - 😝 [Age is just..](http://9gag.com/gag/arWpKA7)
+ - 👉 [Dafuq](http://9gag.com/gag/aK1z3oO)<!-- MEMES:END -->
 
 --- 
 
