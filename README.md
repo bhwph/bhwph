@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [Does anyone know what are those \u201efood\u201d items?](http://9gag.com/gag/arWpNYX)
- - 😝 [Age is just..](http://9gag.com/gag/arWpKA7)
- - 👉 [Dafuq](http://9gag.com/gag/aK1z3oO)<!-- MEMES:END -->
+ - 6️⃣ [The Modern World.](http://9gag.com/gag/aO2qv6M)
+ - 😝 [Gotye Sues Doechii For $10 Million Over &#39;Somebody I Used To Know&#39; Sample In Her Biggest Hit](http://9gag.com/gag/aAQYw5o)
+ - 👉 [Can you see the spinning flying bird? Whenever you pause the video, it will disappear.](http://9gag.com/gag/awgr5A8)<!-- MEMES:END -->
 
 --- 
 
