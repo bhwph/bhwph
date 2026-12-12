@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government&#39;s approach to incident response &lpar;Eric Geller/Cybersecurity Dive&rpar;](https://www.techmeme.com/261211/p39#a261211p39)
- - [Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261211/p38#a261211p38)
- - [DHS inspector general finds CISA didn&#39;t do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable &lpar;Lindsey Wilkinson/FedScoop&rpar;](https://www.techmeme.com/261211/p37#a261211p37)<!-- TECH:END -->
+ - [Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they&#39;d spent a lot or all their free time differently &lpar;Derek Thompson&rpar;](https://www.techmeme.com/261212/p20#a261212p20)
+ - [Deep dive on the online gambling boom&#39;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&#39;s AG unveiled rules to flag at-risk bettors &lpar;NBC News&rpar;](https://www.techmeme.com/261212/p19#a261212p19)
+ - [Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 13, #811](https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-sunday-dec-13-811/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
