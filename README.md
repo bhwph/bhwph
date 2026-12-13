@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they&#39;d spent a lot or all their free time differently &lpar;Derek Thompson&rpar;](https://www.techmeme.com/261212/p20#a261212p20)
- - [Deep dive on the online gambling boom&#39;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&#39;s AG unveiled rules to flag at-risk bettors &lpar;NBC News&rpar;](https://www.techmeme.com/261212/p19#a261212p19)
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 13, #811](https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-sunday-dec-13-811/)<!-- TECH:END -->
+ - [Dyson Gifting Sale &lpar;2026&rpar;: Deals on Cordless Vacuums and Hair Tools](https://www.wired.com/story/dyson-holiday-sale-december-2026/)
+ - [Tested: How much data does Spotify really use, and 3 ways to cut it](https://www.androidauthority.com/save-data-on-spotify-3744029/)
+ - [In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question](https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
