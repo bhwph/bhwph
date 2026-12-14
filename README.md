@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Dyson Gifting Sale &lpar;2026&rpar;: Deals on Cordless Vacuums and Hair Tools](https://www.wired.com/story/dyson-holiday-sale-december-2026/)
- - [Tested: How much data does Spotify really use, and 3 ways to cut it](https://www.androidauthority.com/save-data-on-spotify-3744029/)
- - [In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question](https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/)<!-- TECH:END -->
+ - [Atlanta-based Slip Robotics, which makes robots that load and unload trailers, raised a $60M Series C led by Event Horizon, bringing its total funding to ~$105M &lpar;Colin Campbell/Axios&rpar;](https://www.techmeme.com/261214/p3#a261214p3)
+ - [Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET &lpar;Bipasha Dey/Reuters&rpar;](https://www.techmeme.com/261214/p2#a261214p2)
+ - [WhatsApp, Instagram, and Facebook are down for thousands of users worldwide](https://www.androidauthority.com/whatsapp-instagram-facebook-down-outage-3745902/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
