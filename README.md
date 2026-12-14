@@ -136,7 +136,7 @@ while(dev.isCoding() && dev.isStuck())
 <!-- MEMES:START -->
  - 6️⃣ [Hawaiian man](http://9gag.com/gag/aEMwYOp)
  - 😝 [Can you see the spinning flying bird? Whenever you pause the video, it will disappear.](http://9gag.com/gag/awgr5A8)
- - 👉 [In what sorcery is going on?!](http://9gag.com/gag/a785r0m)<!-- MEMES:END -->
+ - 👉 [Hmm.](http://9gag.com/gag/axWNVpY)<!-- MEMES:END -->
 
 --- 
 
