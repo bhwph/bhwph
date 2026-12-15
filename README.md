@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Atlanta-based Slip Robotics, which makes robots that load and unload trailers, raised a $60M Series C led by Event Horizon, bringing its total funding to ~$105M &lpar;Colin Campbell/Axios&rpar;](https://www.techmeme.com/261214/p3#a261214p3)
- - [Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET &lpar;Bipasha Dey/Reuters&rpar;](https://www.techmeme.com/261214/p2#a261214p2)
- - [WhatsApp, Instagram, and Facebook are down for thousands of users worldwide](https://www.androidauthority.com/whatsapp-instagram-facebook-down-outage-3745902/)<!-- TECH:END -->
+ - [Here’s your first look at new inbox categories in Google Messages](https://www.androidauthority.com/google-messages-inbox-categories-apk-teardown-3746405/)
+ - [Google Photos is bringing one of its best mobile features to the web](https://www.androidauthority.com/google-photos-stacks-web-version-3746420/)
+ - [Motorola’s Razr Flex 2027 goes head-to-head with the iPhone Duo in leaked photos](https://www.androidauthority.com/motorola-razr-flex-2027-vs-iphone-duo-images-3746402/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
