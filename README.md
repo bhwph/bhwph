@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The Trump administration asked Congress to provide $50B in AI-related DOD funding; Emil Michael says it&#39;s a &quot;fraction&quot; of AI spending in the private sector &lpar;Washington Post&rpar;](https://www.techmeme.com/261215/p55#a261215p55)
- - [OpenAI details &quot;dynamic weird machine programming&quot; where a model adapts the exploits for a live target, and says GPT-6 Cyber got code execution in every trial &lpar;Dave Aitel/OpenAI&rpar;](https://www.techmeme.com/261215/p54#a261215p54)
- - [An interview with new Boston Dynamics CEO Rohit Prasad, as the company faces US and Chinese competition and seeks to commercialize its Atlas humanoid robot &lpar;Samantha Kelly/Bloomberg&rpar;](https://www.techmeme.com/261215/p53#a261215p53)<!-- TECH:END -->
+ - [I tested several cases for the Switch 2 and these are the best](https://www.theverge.com/reviews/691319/best-switch-2-cases)
+ - [Meta’s Muse AI Is Now Running on Glasses in Beta](https://www.cnet.com/tech/mobile/meta-muse-ai-agent-glasses-beta/)
+ - [You can talk to Muse on Meta’s AI smart glasses now](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
