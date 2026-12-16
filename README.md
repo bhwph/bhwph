@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Here’s your first look at new inbox categories in Google Messages](https://www.androidauthority.com/google-messages-inbox-categories-apk-teardown-3746405/)
- - [Google Photos is bringing one of its best mobile features to the web](https://www.androidauthority.com/google-photos-stacks-web-version-3746420/)
- - [Motorola’s Razr Flex 2027 goes head-to-head with the iPhone Duo in leaked photos](https://www.androidauthority.com/motorola-razr-flex-2027-vs-iphone-duo-images-3746402/)<!-- TECH:END -->
+ - [The Trump administration asked Congress to provide $50B in AI-related DOD funding; Emil Michael says it&#39;s a &quot;fraction&quot; of AI spending in the private sector &lpar;Washington Post&rpar;](https://www.techmeme.com/261215/p55#a261215p55)
+ - [OpenAI details &quot;dynamic weird machine programming&quot; where a model adapts the exploits for a live target, and says GPT-6 Cyber got code execution in every trial &lpar;Dave Aitel/OpenAI&rpar;](https://www.techmeme.com/261215/p54#a261215p54)
+ - [An interview with new Boston Dynamics CEO Rohit Prasad, as the company faces US and Chinese competition and seeks to commercialize its Atlas humanoid robot &lpar;Samantha Kelly/Bloomberg&rpar;](https://www.techmeme.com/261215/p53#a261215p53)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
