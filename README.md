@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [How many times mainstream media have been caught doing stuff like this now](http://9gag.com/gag/aLLKwW5)
- - 😝 [How many times mainstream media have been caught doing stuff like this now](http://9gag.com/gag/aLLKwW5)
- - 👉 [How many times mainstream media have been caught doing stuff like this now](http://9gag.com/gag/aLLKwW5)<!-- MEMES:END -->
+ - 6️⃣ [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)
+ - 😝 [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)
+ - 👉 [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)<!-- MEMES:END -->
 
 --- 
 
