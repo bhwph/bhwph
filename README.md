@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple Watch Ultra 3 drops to its lowest price with $250 off](https://www.androidauthority.com/apple-watch-ultra-3-deal-amazon-3747721/)
- - [In his opening remarks, Commerce Secretary Howard Lutnick defends his department and tries to deflect criticism from President Trump to the Biden administration &lpar;Alicia Diaz/Bloomberg&rpar;](https://www.techmeme.com/261217/p35#a261217p35)
- - [US Commerce Secretary Howard Lutnick says he expects ex-Megaspeed exec Alice Huang and associate Kang Wei to be indicted &quot;very soon&quot;, but offers few details &lpar;Alicia Diaz/Bloomberg&rpar;](https://www.techmeme.com/261217/p34#a261217p34)<!-- TECH:END -->
+ - [LG Indoor Cam review: A sleek &amp; reliable camera for Apple Home with a polished experience](https://appleinsider.com/articles/26/12/17/lg-indoor-cam-review-a-sleek-reliable-camera-for-apple-home-with-a-polished-experience?utm_source=rss)
+ - [Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people&#39;s lips from video footage, and more &lpar;Robert Hart/The Verge&rpar;](https://www.techmeme.com/261217/p55#a261217p55)
+ - [Motorola’s next Moto G Power gets exposed in new leak](https://www.androidauthority.com/moto-g-power-2027-images-3747823/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
