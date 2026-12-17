@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [I tested several cases for the Switch 2 and these are the best](https://www.theverge.com/reviews/691319/best-switch-2-cases)
- - [Meta’s Muse AI Is Now Running on Glasses in Beta](https://www.cnet.com/tech/mobile/meta-muse-ai-agent-glasses-beta/)
- - [You can talk to Muse on Meta’s AI smart glasses now](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)<!-- TECH:END -->
+ - [Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership &lpar;Richard Nieva/Forbes&rpar;](https://www.techmeme.com/261216/p76#a261216p76)
+ - [Can GPT-6.3 Astra really guess your phone PIN? We got some answers from the people who tested it](https://www.androidauthority.com/gpt-6-3-astra-phone-pin-guessing-intelligence-interview-3747449/)
+ - [The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite evidence of accuracy &lpar;Gilad Edelman/The Atlantic&rpar;](https://www.techmeme.com/261216/p75#a261216p75)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
