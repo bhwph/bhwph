@@ -134,8 +134,8 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [Aging like fine milk](http://9gag.com/gag/aMd1xnA)
- - 😝 [Shark ordered takeaway](http://9gag.com/gag/aBZKmRx)
+ - 6️⃣ [How many times mainstream media have been caught doing stuff like this now](http://9gag.com/gag/aLLKwW5)
+ - 😝 [How many times mainstream media have been caught doing stuff like this now](http://9gag.com/gag/aLLKwW5)
  - 👉 [How many times mainstream media have been caught doing stuff like this now](http://9gag.com/gag/aLLKwW5)<!-- MEMES:END -->
 
 --- 
