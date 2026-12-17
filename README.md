@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [We got nuke on mordor before gta6 on pc](http://9gag.com/gag/a9zdRro)
- - 😝 [WWYD?](http://9gag.com/gag/aPxvjgP)
- - 👉 [We got nuke on mordor before gta6 on pc](http://9gag.com/gag/a9zdRro)<!-- MEMES:END -->
+ - 6️⃣ [Aging like fine milk](http://9gag.com/gag/aMd1xnA)
+ - 😝 [Shark ordered takeaway](http://9gag.com/gag/aBZKmRx)
+ - 👉 [How many times mainstream media have been caught doing stuff like this now](http://9gag.com/gag/aLLKwW5)<!-- MEMES:END -->
 
 --- 
 
