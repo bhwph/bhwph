@@ -135,8 +135,8 @@ while(dev.isCoding() && dev.isStuck())
 
 <!-- MEMES:START -->
  - 6️⃣ [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)
- - 😝 [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)
- - 👉 [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)<!-- MEMES:END -->
+ - 😝 [The USA is a complete joke.](http://9gag.com/gag/a3GY1G8)
+ - 👉 [Is it A or B?](http://9gag.com/gag/amWXg3V)<!-- MEMES:END -->
 
 --- 
 
