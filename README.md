@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The first live-action Zelda movie footage is coming next week](https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date)
- - [Leaked specs reveal a better processor and battery life for the Google Pixel 11a](https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak)
- - [Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261218/p14#a261218p14)<!-- TECH:END -->
+ - [An air traffic controller turned whistleblower tells Congress that the FAA&#39;s rollout of an AI tool is confusing controllers and putting flight safety at risk &lpar;Allyson Versprille/Bloomberg&rpar;](https://www.techmeme.com/261218/p31#a261218p31)
+ - [A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain&#39;s TOT Power Control was based on &quot;speculation&quot; &lpar;Blake Brittain/Reuters&rpar;](https://www.techmeme.com/261218/p30#a261218p30)
+ - [Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea&#39;s TraderTraitor &lpar;Ben Weiss/Bloomberg&rpar;](https://www.techmeme.com/261218/p29#a261218p29)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
