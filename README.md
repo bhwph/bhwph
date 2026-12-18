@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [LG Indoor Cam review: A sleek &amp; reliable camera for Apple Home with a polished experience](https://appleinsider.com/articles/26/12/17/lg-indoor-cam-review-a-sleek-reliable-camera-for-apple-home-with-a-polished-experience?utm_source=rss)
- - [Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people&#39;s lips from video footage, and more &lpar;Robert Hart/The Verge&rpar;](https://www.techmeme.com/261217/p55#a261217p55)
- - [Motorola’s next Moto G Power gets exposed in new leak](https://www.androidauthority.com/moto-g-power-2027-images-3747823/)<!-- TECH:END -->
+ - [Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March &lpar;Kyle Baird/The Block&rpar;](https://www.techmeme.com/261217/p67#a261217p67)
+ - [The FTC and DOJ say &quot;reverse acquihire transactions&quot; are subject to mandatory antitrust review and companies must notify the federal government about them &lpar;Leah Nylen/Bloomberg&rpar;](https://www.techmeme.com/261217/p66#a261217p66)
+ - [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
