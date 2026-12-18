@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March &lpar;Kyle Baird/The Block&rpar;](https://www.techmeme.com/261217/p67#a261217p67)
- - [The FTC and DOJ say &quot;reverse acquihire transactions&quot; are subject to mandatory antitrust review and companies must notify the federal government about them &lpar;Leah Nylen/Bloomberg&rpar;](https://www.techmeme.com/261217/p66#a261217p66)
- - [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)<!-- TECH:END -->
+ - [The first live-action Zelda movie footage is coming next week](https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date)
+ - [Leaked specs reveal a better processor and battery life for the Google Pixel 11a](https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak)
+ - [Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261218/p14#a261218p14)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
