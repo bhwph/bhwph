@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B &lpar;Chainalysis&rpar;](https://www.techmeme.com/261219/p10#a261219p10)
- - [Get into Mac gaming with these massive holiday discounts](https://appleinsider.com/articles/26/12/19/get-into-mac-gaming-with-these-massive-holiday-discounts?utm_source=rss)
- - [Celebrities Aren’t the Worst Part of the Border Control Data Exposures](https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/)<!-- TECH:END -->
+ - [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
+ - [Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain &lpar;Amanda Caswell/The New Stack&rpar;](https://www.techmeme.com/261219/p13#a261219p13)
+ - [Anthropic&#39;s plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is &lpar;Nathan Lambert/Interconnects AI&rpar;](https://www.techmeme.com/261219/p12#a261219p12)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
