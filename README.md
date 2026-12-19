@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [An air traffic controller turned whistleblower tells Congress that the FAA&#39;s rollout of an AI tool is confusing controllers and putting flight safety at risk &lpar;Allyson Versprille/Bloomberg&rpar;](https://www.techmeme.com/261218/p31#a261218p31)
- - [A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain&#39;s TOT Power Control was based on &quot;speculation&quot; &lpar;Blake Brittain/Reuters&rpar;](https://www.techmeme.com/261218/p30#a261218p30)
- - [Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea&#39;s TraderTraitor &lpar;Ben Weiss/Bloomberg&rpar;](https://www.techmeme.com/261218/p29#a261218p29)<!-- TECH:END -->
+ - [OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time &lpar;OpenAI&rpar;](https://www.techmeme.com/261218/p47#a261218p47)
+ - [Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be &quot;unpopular&quot; but &quot;the right thing to do for safety&quot; &lpar;Sam McCandlish/Anthropic&rpar;](https://www.techmeme.com/261218/p46#a261218p46)
+ - [A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro&#39;s ouster, but clears him of commodities fraud &lpar;Kate Knibbs/Wired&rpar;](https://www.techmeme.com/261218/p45#a261218p45)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
