@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [Is it A or B?](http://9gag.com/gag/amWXg3V)
- - 😝 [Is it A or B?](http://9gag.com/gag/amWXg3V)
- - 👉 [Is it A or B?](http://9gag.com/gag/amWXg3V)<!-- MEMES:END -->
+ - 6️⃣ [Americans please explain](http://9gag.com/gag/az5b2Yb)
+ - 😝 [Luigi Mangione got 35 years](http://9gag.com/gag/aMd1Evx)
+ - 👉 [Americans please explain](http://9gag.com/gag/az5b2Yb)<!-- MEMES:END -->
 
 --- 
 
