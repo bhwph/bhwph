@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time &lpar;OpenAI&rpar;](https://www.techmeme.com/261218/p47#a261218p47)
- - [Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be &quot;unpopular&quot; but &quot;the right thing to do for safety&quot; &lpar;Sam McCandlish/Anthropic&rpar;](https://www.techmeme.com/261218/p46#a261218p46)
- - [A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro&#39;s ouster, but clears him of commodities fraud &lpar;Kate Knibbs/Wired&rpar;](https://www.techmeme.com/261218/p45#a261218p45)<!-- TECH:END -->
+ - [Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B &lpar;Chainalysis&rpar;](https://www.techmeme.com/261219/p10#a261219p10)
+ - [Get into Mac gaming with these massive holiday discounts](https://appleinsider.com/articles/26/12/19/get-into-mac-gaming-with-these-massive-holiday-discounts?utm_source=rss)
+ - [Celebrities Aren’t the Worst Part of the Border Control Data Exposures](https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
