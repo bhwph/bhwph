@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The US is supercharging car dependency](https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit)
- - [The Best AT&amp;T iPhone Deals: Trade-Ins, Plans, and iPhone Models](https://www.wired.com/story/best-atandt-iphone-deal/)
- - [Google Search can edit your photos with AI — here’s how to use it](https://www.androidauthority.com/google-search-ai-photo-editing-3748154/)<!-- TECH:END -->
+ - [Apple TV&#39;s &#39;Silo&#39; spinoff could be called &#39;Evergreen&#39;](https://appleinsider.com/articles/26/12/20/apple-tvs-silo-spinoff-could-be-called-evergreen?utm_source=rss)
+ - [Grok Build uses AI to compile iOS apps in a cloud virtual Mac, with caveats](https://appleinsider.com/articles/26/12/20/grok-builds-uses-ai-to-compile-ios-apps-in-a-cloud-virtual-mac-with-caveats?utm_source=rss)
+ - [Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code&#39;s memory and CPU use by 40% each &lpar;Paul Sawers/The New Stack&rpar;](https://www.techmeme.com/261220/p16#a261220p16)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
