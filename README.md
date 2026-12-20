@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe &lpar;Ionut Arghire/SecurityWeek&rpar;](https://www.techmeme.com/261219/p16#a261219p16)
- - [A look at Shenzhen&#39;s AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China &lpar;Gill Plimmer/Financial Times&rpar;](https://www.techmeme.com/261219/p15#a261219p15)
- - [Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 20, #2010](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-20-puzzle-2010/)<!-- TECH:END -->
+ - [The US is supercharging car dependency](https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit)
+ - [The Best AT&amp;T iPhone Deals: Trade-Ins, Plans, and iPhone Models](https://www.wired.com/story/best-atandt-iphone-deal/)
+ - [Google Search can edit your photos with AI — here’s how to use it](https://www.androidauthority.com/google-search-ai-photo-editing-3748154/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
