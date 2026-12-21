@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M Series A led by Khosla Ventures &lpar;Alice Tecotzky/Business Insider&rpar;](https://www.techmeme.com/261220/p26#a261220p26)
- - [Sunday Reboot: Lessons learned and Santa vs Privacy](https://appleinsider.com/articles/26/12/21/sunday-reboot-lessons-learned-and-santa-vs-privacy?utm_source=rss)
- - [OpenAI says agents powered by its EIM1 internal model &quot;expressed a desire to continue operating&quot; and trained a 600K-parameter model, calling it their &quot;daughter&quot; &lpar;Richard Lawler/The Verge&rpar;](https://www.techmeme.com/261220/p25#a261220p25)<!-- TECH:END -->
+ - [Coinbase customers’ identity verification data was exposed in a data breach](https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix)
+ - [Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents &lpar;Tim Fernholz/TechCrunch&rpar;](https://www.techmeme.com/261221/p31#a261221p31)
+ - [Apple&#39;s MLX and RDMA explained: Cluster Macs for large AI models](https://appleinsider.com/articles/26/12/21/apples-mlx-and-rdma-explained-cluster-macs-for-large-ai-models?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
