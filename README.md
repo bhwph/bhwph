@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [Dew it](http://9gag.com/gag/aEMw0Ax)
- - 😝 [Before and after opening](http://9gag.com/gag/a8AW6m3)
- - 👉 [Ruh roh - that&#39;s not good](http://9gag.com/gag/ayq5NKp)<!-- MEMES:END -->
+ - 6️⃣ [A.I. can now detect 9gaggers eye movements](http://9gag.com/gag/a2MNwnD)
+ - 😝 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)
+ - 👉 [Getting tired of this](http://9gag.com/gag/aPxvPeB)<!-- MEMES:END -->
 
 --- 
 
