@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple TV&#39;s &#39;Silo&#39; spinoff could be called &#39;Evergreen&#39;](https://appleinsider.com/articles/26/12/20/apple-tvs-silo-spinoff-could-be-called-evergreen?utm_source=rss)
- - [Grok Build uses AI to compile iOS apps in a cloud virtual Mac, with caveats](https://appleinsider.com/articles/26/12/20/grok-builds-uses-ai-to-compile-ios-apps-in-a-cloud-virtual-mac-with-caveats?utm_source=rss)
- - [Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code&#39;s memory and CPU use by 40% each &lpar;Paul Sawers/The New Stack&rpar;](https://www.techmeme.com/261220/p16#a261220p16)<!-- TECH:END -->
+ - [Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M Series A led by Khosla Ventures &lpar;Alice Tecotzky/Business Insider&rpar;](https://www.techmeme.com/261220/p26#a261220p26)
+ - [Sunday Reboot: Lessons learned and Santa vs Privacy](https://appleinsider.com/articles/26/12/21/sunday-reboot-lessons-learned-and-santa-vs-privacy?utm_source=rss)
+ - [OpenAI says agents powered by its EIM1 internal model &quot;expressed a desire to continue operating&quot; and trained a 600K-parameter model, calling it their &quot;daughter&quot; &lpar;Richard Lawler/The Verge&rpar;](https://www.techmeme.com/261220/p25#a261220p25)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
