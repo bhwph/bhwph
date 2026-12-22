@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [FTC sues Roblox for allegedly misleading parents about child safety](https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit)
- - [JBL Clip 4 returns to its record-low price with 50% off](https://www.androidauthority.com/jbl-clip-4-amazon-deal-3749302/)
- - [Apple Watch SE 3 with cellular returns to its record-low $259](https://www.androidauthority.com/apple-watch-se-3-cellular-amazon-deal-3749301/)<!-- TECH:END -->
+ - [Don&#39;t let Claude save your website passwords even though it can](https://appleinsider.com/articles/26/12/22/dont-let-claude-save-your-website-passwords-even-though-it-can?utm_source=rss)
+ - [Google and GM launch a new Gemini-powered in-car assistant with offline support](https://www.androidauthority.com/gm-onstar-ai-assistant-google-gemini-3749444/)
+ - [Chromecast with Google TV users say their devices keep forgetting volume control preferences](https://www.androidauthority.com/chromecast-volume-control-bug-update-3749429/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
