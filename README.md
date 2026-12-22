@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Coinbase customers’ identity verification data was exposed in a data breach](https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix)
- - [Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents &lpar;Tim Fernholz/TechCrunch&rpar;](https://www.techmeme.com/261221/p31#a261221p31)
- - [Apple&#39;s MLX and RDMA explained: Cluster Macs for large AI models](https://appleinsider.com/articles/26/12/21/apples-mlx-and-rdma-explained-cluster-macs-for-large-ai-models?utm_source=rss)<!-- TECH:END -->
+ - [AT&amp;T, T-Mobile, and Verizon pick their first satellite partner to fight dead zones](https://www.androidauthority.com/att-t-mobile-verizon-satellite-partner-3748960/)
+ - [Samsung announces Exynos 2700: Here’s what the chip expected in the Galaxy S27 brings](https://www.androidauthority.com/samsung-exynos-2700-announced-3748958/)
+ - [Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing &lpar;Debby Wu/Bloomberg&rpar;](https://www.techmeme.com/261221/p51#a261221p51)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
