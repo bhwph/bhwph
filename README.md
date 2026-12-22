@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [A.I. can now detect 9gaggers eye movements](http://9gag.com/gag/a2MNwnD)
+ - 6️⃣ [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
  - 😝 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)
- - 👉 [Getting tired of this](http://9gag.com/gag/aPxvPeB)<!-- MEMES:END -->
+ - 👉 [Would you rather live in a world without AI?](http://9gag.com/gag/a9zdv3K)<!-- MEMES:END -->
 
 --- 
 
