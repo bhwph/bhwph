@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [AT&amp;T, T-Mobile, and Verizon pick their first satellite partner to fight dead zones](https://www.androidauthority.com/att-t-mobile-verizon-satellite-partner-3748960/)
- - [Samsung announces Exynos 2700: Here’s what the chip expected in the Galaxy S27 brings](https://www.androidauthority.com/samsung-exynos-2700-announced-3748958/)
- - [Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing &lpar;Debby Wu/Bloomberg&rpar;](https://www.techmeme.com/261221/p51#a261221p51)<!-- TECH:END -->
+ - [FTC sues Roblox for allegedly misleading parents about child safety](https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit)
+ - [JBL Clip 4 returns to its record-low price with 50% off](https://www.androidauthority.com/jbl-clip-4-amazon-deal-3749302/)
+ - [Apple Watch SE 3 with cellular returns to its record-low $259](https://www.androidauthority.com/apple-watch-se-3-cellular-amazon-deal-3749301/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
