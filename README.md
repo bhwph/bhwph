@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Don&#39;t let Claude save your website passwords even though it can](https://appleinsider.com/articles/26/12/22/dont-let-claude-save-your-website-passwords-even-though-it-can?utm_source=rss)
- - [Google and GM launch a new Gemini-powered in-car assistant with offline support](https://www.androidauthority.com/gm-onstar-ai-assistant-google-gemini-3749444/)
- - [Chromecast with Google TV users say their devices keep forgetting volume control preferences](https://www.androidauthority.com/chromecast-volume-control-bug-update-3749429/)<!-- TECH:END -->
+ - [How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China &lpar;Stu Woo/Wall Street Journal&rpar;](https://www.techmeme.com/261222/p53#a261222p53)
+ - [Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana&#39;s AG over its alleged role in creating a platform that harmed minors &lpar;Victoria Eavis/Montana Free Press&rpar;](https://www.techmeme.com/261222/p52#a261222p52)
+ - [Sources: an interagency panel suggested 20-30 names for Commerce&#39;s Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 &lpar;Robbie Whelan/Wall Street Journal&rpar;](https://www.techmeme.com/261222/p51#a261222p51)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
