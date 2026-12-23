@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China &lpar;Stu Woo/Wall Street Journal&rpar;](https://www.techmeme.com/261222/p53#a261222p53)
- - [Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana&#39;s AG over its alleged role in creating a platform that harmed minors &lpar;Victoria Eavis/Montana Free Press&rpar;](https://www.techmeme.com/261222/p52#a261222p52)
- - [Sources: an interagency panel suggested 20-30 names for Commerce&#39;s Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 &lpar;Robbie Whelan/Wall Street Journal&rpar;](https://www.techmeme.com/261222/p51#a261222p51)<!-- TECH:END -->
+ - [iPhone Duo 2 rumored to get iPhone 18 Pro-like camera island](https://appleinsider.com/articles/26/12/23/iphone-duo-2-rumored-to-get-iphone-18-pro-like-camera-island?utm_source=rss)
+ - [Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today](https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale)
+ - [Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
