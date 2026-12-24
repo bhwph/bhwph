@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [How to get your 2026 Apple Music Replay playlist](https://appleinsider.com/inside/apple-music/tips/how-to-get-your-2023-apple-music-replay-playlist?utm_source=rss)
- - [METR: agents powered by Anthropic&#39;s Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success &lpar;Kalyeena Makortoff/The Guardian&rpar;](https://www.techmeme.com/261223/p40#a261223p40)
- - [Larry Ellison&#39;s net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 &lpar;Alicia Park/Forbes&rpar;](https://www.techmeme.com/261223/p39#a261223p39)<!-- TECH:END -->
+ - [Someone got macOS running on an Oppo tablet](https://appleinsider.com/articles/26/12/24/someone-got-macos-running-on-an-oppo-tablet?utm_source=rss)
+ - [How HomeView could deliver the smart home success HomePod never did](https://appleinsider.com/articles/26/12/24/how-homeview-could-deliver-the-smart-home-success-homepod-never-did?utm_source=rss)
+ - [Today’s NYT Mini Crossword Answers for Thursday, Dec. 24](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-24-2026/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
