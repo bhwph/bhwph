@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [I have seen enough early days 4chan to know what is going on.](http://9gag.com/gag/aXLb7bd)
- - 😝 [Yes indeed](http://9gag.com/gag/aK1zvKO)
- - 👉 [I have seen enough early days 4chan to know what is going on.](http://9gag.com/gag/aXLb7bd)<!-- MEMES:END -->
+ - 6️⃣ [Yes indeed](http://9gag.com/gag/aK1zvKO)
+ - 😝 [I have seen enough early days 4chan to know what is going on.](http://9gag.com/gag/aXLb7bd)
+ - 👉 [Yes indeed](http://9gag.com/gag/aK1zvKO)<!-- MEMES:END -->
 
 --- 
 
