@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [How to use SteamCMD to install game servers using macOS Terminal](https://appleinsider.com/inside/macos/tips/how-to-use-steamcmd-to-install-game-servers-using-macos-terminal?utm_source=rss)
- - [YouTube users report endless buffering and painfully low video quality](https://www.androidauthority.com/youtube-buffering-playback-issues-3749843/)
- - [The New York Times Embraces Photoshop Again Now That Adobe Lets You Turn Off AI](https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/)<!-- TECH:END -->
+ - [How to get your 2026 Apple Music Replay playlist](https://appleinsider.com/inside/apple-music/tips/how-to-get-your-2023-apple-music-replay-playlist?utm_source=rss)
+ - [METR: agents powered by Anthropic&#39;s Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success &lpar;Kalyeena Makortoff/The Guardian&rpar;](https://www.techmeme.com/261223/p40#a261223p40)
+ - [Larry Ellison&#39;s net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 &lpar;Alicia Park/Forbes&rpar;](https://www.techmeme.com/261223/p39#a261223p39)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
