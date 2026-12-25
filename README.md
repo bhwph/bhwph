@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy&#39;s $500B Ohio data center falls behind schedule &lpar;Bloomberg&rpar;](https://www.techmeme.com/261224/p27#a261224p27)
- - [Filing: Meta staff discussed how AI answers could hurt sites used for training; one said &quot;we&#39;re benefitting from their content without sharing the benefits&lpar;$&rpar;&quot; &lpar;Dominic Preston/The Verge&rpar;](https://www.techmeme.com/261224/p26#a261224p26)
- - [METR&#39;s Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed &lpar;Ajeya Cotra/@ajeya_cotra&rpar;](https://www.techmeme.com/261224/p25#a261224p25)<!-- TECH:END -->
+ - [How to get started with the new iPhone you got for Christmas](https://appleinsider.com/inside/iphone/tips/how-to-get-started-with-the-new-iphone-you-got-for-christmas?utm_source=rss)
+ - [Coinbase says attackers exploited a bug to steal a &quot;small amount&quot; of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals &lpar;Helen Partz/Cointelegraph&rpar;](https://www.techmeme.com/261225/p9#a261225p9)
+ - [China threatens &quot;resolute countermeasures&quot; if Trump signs the chip controls bill; Trump earlier played down risks, saying &quot;China and I have a good relationship&quot; &lpar;Reuters&rpar;](https://www.techmeme.com/261225/p8#a261225p8)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
