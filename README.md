@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261224/p24#a261224p24)
- - [Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US &lpar;Benjamin Oreskes/New York Times&rpar;](https://www.techmeme.com/261224/p23#a261224p23)
- - [Pebble adds support for watch face plugins; new calling and texting features are next](https://www.androidauthority.com/pebble-plugins-battery-life-upgrades-3749915/)<!-- TECH:END -->
+ - [Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy&#39;s $500B Ohio data center falls behind schedule &lpar;Bloomberg&rpar;](https://www.techmeme.com/261224/p27#a261224p27)
+ - [Filing: Meta staff discussed how AI answers could hurt sites used for training; one said &quot;we&#39;re benefitting from their content without sharing the benefits&lpar;$&rpar;&quot; &lpar;Dominic Preston/The Verge&rpar;](https://www.techmeme.com/261224/p26#a261224p26)
+ - [METR&#39;s Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed &lpar;Ajeya Cotra/@ajeya_cotra&rpar;](https://www.techmeme.com/261224/p25#a261224p25)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
