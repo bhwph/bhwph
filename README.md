@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Today’s NYT Mini Crossword Answers for Saturday, Dec. 26](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-26-2026/)
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 26, #824](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-26-puzzle-824/)
- - [Today’s NYT Strands Hints, Spangram and Answers for Saturday, Dec. 26, #1028](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-26-puzzle-1028/)<!-- TECH:END -->
+ - [I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)
+ - [What to do first with that new Apple Vision Pro under the Christmas Tree](https://appleinsider.com/articles/26/12/26/what-to-do-first-with-that-new-apple-vision-pro-under-the-christmas-tree?utm_source=rss)
+ - [Your Next Phone Upgrade Might Look Different as RAMageddon Continues Into 2027](https://www.cnet.com/tech/mobile/your-next-phone-upgrade-might-look-different-as-ramageddon-continues-into-2027/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
