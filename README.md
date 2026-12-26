@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 &lpar;Lawrence Abrams/BleepingComputer&rpar;](https://www.techmeme.com/261225/p12#a261225p12)
- - [China&#39;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &lpar;Financial Times&rpar;](https://www.techmeme.com/261225/p11#a261225p11)
- - [Sources: Amazon is in talks to connect with OpenAI&#39;s and Meta&#39;s AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions &lpar;Rafe Rosner-Uddin/Financial Times&rpar;](https://www.techmeme.com/261225/p10#a261225p10)<!-- TECH:END -->
+ - [Today’s NYT Mini Crossword Answers for Saturday, Dec. 26](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-26-2026/)
+ - [Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 26, #824](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-26-puzzle-824/)
+ - [Today’s NYT Strands Hints, Spangram and Answers for Saturday, Dec. 26, #1028](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-26-puzzle-1028/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
