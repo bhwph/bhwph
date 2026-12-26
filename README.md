@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)
- - [What to do first with that new Apple Vision Pro under the Christmas Tree](https://appleinsider.com/articles/26/12/26/what-to-do-first-with-that-new-apple-vision-pro-under-the-christmas-tree?utm_source=rss)
- - [Your Next Phone Upgrade Might Look Different as RAMageddon Continues Into 2027](https://www.cnet.com/tech/mobile/your-next-phone-upgrade-might-look-different-as-ramageddon-continues-into-2027/)<!-- TECH:END -->
+ - [Live Activities for App Store downloads could arrive in iOS 27.4](https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274?utm_source=rss)
+ - [Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated &lpar;Cristina Criddle/Financial Times&rpar;](https://www.techmeme.com/261226/p8#a261226p8)
+ - [Year-end AirPods deals drive prices down to $99](https://appleinsider.com/articles/26/12/26/year-end-airpods-deals-drive-prices-down-to-99?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
