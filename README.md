@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The latest Yoto Mini is my kid’s favorite &lpar;and only&rpar; gadget](https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on)
- - [Celebrate the New Year in Japan with Daruma, in-person gacha games, &amp; AirTag](https://appleinsider.com/articles/26/12/27/celebrate-the-new-year-in-japan-with-daruma-in-person-gacha-games-airtag?utm_source=rss)
- - [Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions &lpar;Humza Jilani/New York Times&rpar;](https://www.techmeme.com/261227/p8#a261227p8)<!-- TECH:END -->
+ - [Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 &lpar;Financial Times&rpar;](https://www.techmeme.com/261227/p11#a261227p11)
+ - [Florida&#39;s Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper &lpar;Lawrence Abrams/BleepingComputer&rpar;](https://www.techmeme.com/261227/p10#a261227p10)
+ - [Five apps Mike Wuerthele uses every day](https://appleinsider.com/articles/26/12/27/five-apps-mike-wuerthele-uses-every-day?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
