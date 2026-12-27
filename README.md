@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Live Activities for App Store downloads could arrive in iOS 27.4](https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274?utm_source=rss)
- - [Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated &lpar;Cristina Criddle/Financial Times&rpar;](https://www.techmeme.com/261226/p8#a261226p8)
- - [Year-end AirPods deals drive prices down to $99](https://appleinsider.com/articles/26/12/26/year-end-airpods-deals-drive-prices-down-to-99?utm_source=rss)<!-- TECH:END -->
+ - [Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029/)
+ - [Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295/)
+ - [Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 27, #2017](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-27-puzzle-2017/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
