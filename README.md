@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [Cat be like: Hello?? I exist too.\u00a0Blame the Predator Atlas 8 with Intel\u00ae Arc\u2122 G3 Extreme. One more game always turns into five.](http://9gag.com/gag/aMd1zM6)
- - 😝 [Merry Christmas from Canada](http://9gag.com/gag/aLLKdm6)
- - 👉 [Must resist temptation](http://9gag.com/gag/ayq5YQq)<!-- MEMES:END -->
+ - 6️⃣ [My favorite is Tirpitz](http://9gag.com/gag/a6DwjGe)
+ - 😝 [Dave spent the whole morning licking his balls](http://9gag.com/gag/aqRmYYj)
+ - 👉 [X-mas](http://9gag.com/gag/ayq5YYq)<!-- MEMES:END -->
 
 --- 
 
