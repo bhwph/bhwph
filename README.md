@@ -135,8 +135,8 @@ while(dev.isCoding() && dev.isStuck())
 
 <!-- MEMES:START -->
  - 6️⃣ [Cat be like: Hello?? I exist too.\u00a0Blame the Predator Atlas 8 with Intel\u00ae Arc\u2122 G3 Extreme. One more game always turns into five.](http://9gag.com/gag/aMd1zM6)
- - 😝 [What is the FIRST thing you would look for?](http://9gag.com/gag/aBZKXoQ)
- - 👉 [Art!?](http://9gag.com/gag/aD70OXK)<!-- MEMES:END -->
+ - 😝 [Merry Christmas from Canada](http://9gag.com/gag/aLLKdm6)
+ - 👉 [Must resist temptation](http://9gag.com/gag/ayq5YQq)<!-- MEMES:END -->
 
 --- 
 
