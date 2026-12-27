@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029/)
- - [Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295/)
- - [Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 27, #2017](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-27-puzzle-2017/)<!-- TECH:END -->
+ - [The latest Yoto Mini is my kid’s favorite &lpar;and only&rpar; gadget](https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on)
+ - [Celebrate the New Year in Japan with Daruma, in-person gacha games, &amp; AirTag](https://appleinsider.com/articles/26/12/27/celebrate-the-new-year-in-japan-with-daruma-in-person-gacha-games-airtag?utm_source=rss)
+ - [Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions &lpar;Humza Jilani/New York Times&rpar;](https://www.techmeme.com/261227/p8#a261227p8)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
