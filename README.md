@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch &lpar;Juro Osawa/The Information&rpar;](https://www.techmeme.com/261227/p19#a261227p19)
- - [Your Gmail inbox will soon stop pulling in mail from other accounts](https://www.androidauthority.com/gmail-pop-support-gmailify-ending-january-3750007/)
- - [Today’s NYT Wordle Hints, Answer and Help for Monday, Dec. 28, #2018](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-28-puzzle-2018/)<!-- TECH:END -->
+ - [The AI Movie ‘Gods Don’t Give Gifts’ Is a Bad Movie and a Fascinating Experiment](https://www.cnet.com/culture/entertainment/ai-movie-gods-dont-give-gifts-review/)
+ - [Defense tech startups fear closures or consolidation as Pentagon&#39;s $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress &lpar;Politico&rpar;](https://www.techmeme.com/261228/p19#a261228p19)
+ - [The Apple Watch Series 12 is back to its best price ahead of the new year](https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
