@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [My favorite is Tirpitz](http://9gag.com/gag/a6DwjGe)
- - 😝 [Dave spent the whole morning licking his balls](http://9gag.com/gag/aqRmYYj)
- - 👉 [X-mas](http://9gag.com/gag/ayq5YYq)<!-- MEMES:END -->
+ - 6️⃣ [Dave spent the whole morning licking his balls](http://9gag.com/gag/aqRmYYj)
+ - 😝 [X-mas](http://9gag.com/gag/ayq5YYq)
+ - 👉 [Sea Urchins in hats?](http://9gag.com/gag/aPxv11G)<!-- MEMES:END -->
 
 --- 
 
