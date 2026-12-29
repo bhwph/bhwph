@@ -134,7 +134,7 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [Gamers always see bonus playtime. Turn every spare moment into game time with the Predator Atlas 8.](http://9gag.com/gag/aBZKoqx)
+ - 6️⃣ [9gaggers with 5k+ days](http://9gag.com/gag/aLLKO15)
  - 😝 [Corporate Office Promotion Hack](http://9gag.com/gag/aQgqrjd)
  - 👉 [Ok class, what was his first mistake?](http://9gag.com/gag/aAQYN9g)<!-- MEMES:END -->
 
