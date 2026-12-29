@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The AI Movie ‘Gods Don’t Give Gifts’ Is a Bad Movie and a Fascinating Experiment](https://www.cnet.com/culture/entertainment/ai-movie-gods-dont-give-gifts-review/)
- - [Defense tech startups fear closures or consolidation as Pentagon&#39;s $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress &lpar;Politico&rpar;](https://www.techmeme.com/261228/p19#a261228p19)
- - [The Apple Watch Series 12 is back to its best price ahead of the new year](https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale)<!-- TECH:END -->
+ - [ARMSX2 brings Nintendo DS-style dual-screen layouts to 87 PS2 games](https://www.androidauthority.com/armsx2-3-1-dual-screen-ps2-games-3750449/)
+ - [HONOR’s first wide-screen slab phone leaks with a rear display and a massive battery](https://www.androidauthority.com/honor-800-wide-screen-phone-rear-display-3750445/)
+ - [Samsung update policy: Every Galaxy device and how many Android updates it gets](https://www.androidauthority.com/samsung-android-updates-tracker-1148888/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
