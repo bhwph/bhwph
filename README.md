@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [9gaggers with 5k+ days](http://9gag.com/gag/aLLKO15)
- - 😝 [Corporate Office Promotion Hack](http://9gag.com/gag/aQgqrjd)
- - 👉 [Ok class, what was his first mistake?](http://9gag.com/gag/aAQYN9g)<!-- MEMES:END -->
+ - 6️⃣ [That would be awkward](http://9gag.com/gag/a3GYDY8)
+ - 😝 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)
+ - 👉 [That would be awkward](http://9gag.com/gag/a3GYDY8)<!-- MEMES:END -->
 
 --- 
 
