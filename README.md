@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [India&#39;s Enforcement Directorate accuses local crypto exchange CoinSwitch of conducting ~$5B in cross-border transactions in violation of foreign exchange laws &lpar;Shaurya Malwa/CoinDesk&rpar;](https://www.techmeme.com/261230/p25#a261230p25)
- - [Snapchat will add a 90-minute time limit for teens as part of child safety settlement](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement)
- - [Rave might stream porn, but a court says it isn&#39;t malware](https://appleinsider.com/articles/26/12/30/rave-might-stream-porn-but-a-court-says-it-isnt-malware?utm_source=rss)<!-- TECH:END -->
+ - [Motorola Razr Flex 27 case leak raises questions about Qi2 accessory fit](https://www.androidauthority.com/motorola-razr-flex-case-leak-3751127/)
+ - [Snapchat Agrees to Teen Protections in Potential $500M Settlement of Social Media Addiction Claims](https://www.cnet.com/news/social-media/snapchat-teen-protections-500m-settlement/)
+ - [Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city&#39;s biggest year for IPOs since 2010 &lpar;Sangmi Cha/Bloomberg&rpar;](https://www.techmeme.com/261230/p30#a261230p30)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
