@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data &lpar;Jeff Stone/Bloomberg&rpar;](https://www.techmeme.com/261229/p10#a261229p10)
- - [Wooting’s 100HE is its next full-size keyboard, coming in 2027](https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard)
- - [Anthropic&#39;s Addy Osmani apologizes for Claude&#39;s &quot;system fingerprinting&quot;, says its code was &quot;broader than it needed to be&quot;, and vows stronger pre-release reviews &lpar;Addy Osmani/@addyosmani&rpar;](https://www.techmeme.com/261229/p9#a261229p9)<!-- TECH:END -->
+ - [Today’s NYT Mini Crossword Answers for Wednesday, Dec. 30](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-30-2026/)
+ - [A federal judge rules Trump Media&#39;s Truth API, which sells &quot;real-time&quot; access to Trump&#39;s Truth Social posts, likely violates the First and Fifth amendments &lpar;Todd Spangler/Variety&rpar;](https://www.techmeme.com/261229/p27#a261229p27)
+ - [How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography&#39;s credibility as a 200-year-old institution &lpar;Jason Farago/New York Times&rpar;](https://www.techmeme.com/261229/p26#a261229p26)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
