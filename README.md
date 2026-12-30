@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Today’s NYT Mini Crossword Answers for Wednesday, Dec. 30](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-30-2026/)
- - [A federal judge rules Trump Media&#39;s Truth API, which sells &quot;real-time&quot; access to Trump&#39;s Truth Social posts, likely violates the First and Fifth amendments &lpar;Todd Spangler/Variety&rpar;](https://www.techmeme.com/261229/p27#a261229p27)
- - [How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography&#39;s credibility as a 200-year-old institution &lpar;Jason Farago/New York Times&rpar;](https://www.techmeme.com/261229/p26#a261229p26)<!-- TECH:END -->
+ - [India&#39;s Enforcement Directorate accuses local crypto exchange CoinSwitch of conducting ~$5B in cross-border transactions in violation of foreign exchange laws &lpar;Shaurya Malwa/CoinDesk&rpar;](https://www.techmeme.com/261230/p25#a261230p25)
+ - [Snapchat will add a 90-minute time limit for teens as part of child safety settlement](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement)
+ - [Rave might stream porn, but a court says it isn&#39;t malware](https://appleinsider.com/articles/26/12/30/rave-might-stream-porn-but-a-court-says-it-isnt-malware?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
