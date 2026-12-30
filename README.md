@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [That would be awkward](http://9gag.com/gag/a3GYDY8)
- - 😝 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)
- - 👉 [That would be awkward](http://9gag.com/gag/a3GYDY8)<!-- MEMES:END -->
+ - 6️⃣ [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)
+ - 😝 [That would be awkward](http://9gag.com/gag/a3GYDY8)
+ - 👉 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)<!-- MEMES:END -->
 
 --- 
 
