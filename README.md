@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [Power wash](http://9gag.com/gag/aO2qE8N)
- - 😝 [Female Amazon Driver, 27, Accused Of Having Sex With Boy, 16, Ten Times After Sneaking Into House](http://9gag.com/gag/aZnPXgQ)
- - 👉 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)<!-- MEMES:END -->
+ - 6️⃣ [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)
+ - 😝 [That would be awkward](http://9gag.com/gag/a3GYDY8)
+ - 👉 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)<!-- MEMES:END -->
 
 --- 
 
