@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [32 years of folds later, this iPhone Duo is still going strong](https://appleinsider.com/articles/26/12/31/32-years-of-folds-later-this-iphone-duo-is-still-going-strong?utm_source=rss)
- - [Save $1,000 on Apple&#39;s M5 Max MacBook Pro today only](https://appleinsider.com/articles/26/12/31/save-1000-on-apples-m5-max-macbook-pro-today-only?utm_source=rss)
- - [If you got in on the 2019 Siri privacy suit, second payments are arriving](https://appleinsider.com/articles/26/12/31/if-you-got-in-on-the-2019-siri-privacy-suit-second-payments-are-arriving?utm_source=rss)<!-- TECH:END -->
+ - [Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta &lpar;Zac Hall/9to5Mac&rpar;](https://www.techmeme.com/261231/p21#a261231p21)
+ - [Data Centers Are Still Getting Approved Despite Voters’ November Rebukes](https://www.cnet.com/news/politics/what-election-data-centers-lame-duck-interim/)
+ - [Hackers are evolving unfinished iPhone malware on compromised websites](https://appleinsider.com/articles/26/12/31/hackers-are-evolving-unfinished-iphone-malware-on-compromised-websites?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
