@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Motorola Razr Flex 27 case leak raises questions about Qi2 accessory fit](https://www.androidauthority.com/motorola-razr-flex-case-leak-3751127/)
- - [Snapchat Agrees to Teen Protections in Potential $500M Settlement of Social Media Addiction Claims](https://www.cnet.com/news/social-media/snapchat-teen-protections-500m-settlement/)
- - [Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city&#39;s biggest year for IPOs since 2010 &lpar;Sangmi Cha/Bloomberg&rpar;](https://www.techmeme.com/261230/p30#a261230p30)<!-- TECH:END -->
+ - [Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food &lpar;Achol Arok/The Guardian&rpar;](https://www.techmeme.com/261230/p38#a261230p38)
+ - [A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency&#39;s authority over prediction markets and on challenging US state regulations &lpar;Bloomberg&rpar;](https://www.techmeme.com/261230/p37#a261230p37)
+ - [Dario Amodei says Anthropic is &quot;making security its top priority in the new year&quot; and supports legislation tying AI labs&#39; R&amp;D compute to security milestones &lpar;Dario Amodei/@darioamodei&rpar;](https://www.techmeme.com/261230/p36#a261230p36)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
