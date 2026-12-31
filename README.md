@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food &lpar;Achol Arok/The Guardian&rpar;](https://www.techmeme.com/261230/p38#a261230p38)
- - [A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency&#39;s authority over prediction markets and on challenging US state regulations &lpar;Bloomberg&rpar;](https://www.techmeme.com/261230/p37#a261230p37)
- - [Dario Amodei says Anthropic is &quot;making security its top priority in the new year&quot; and supports legislation tying AI labs&#39; R&amp;D compute to security milestones &lpar;Dario Amodei/@darioamodei&rpar;](https://www.techmeme.com/261230/p36#a261230p36)<!-- TECH:END -->
+ - [32 years of folds later, this iPhone Duo is still going strong](https://appleinsider.com/articles/26/12/31/32-years-of-folds-later-this-iphone-duo-is-still-going-strong?utm_source=rss)
+ - [Save $1,000 on Apple&#39;s M5 Max MacBook Pro today only](https://appleinsider.com/articles/26/12/31/save-1000-on-apples-m5-max-macbook-pro-today-only?utm_source=rss)
+ - [If you got in on the 2019 Siri privacy suit, second payments are arriving](https://appleinsider.com/articles/26/12/31/if-you-got-in-on-the-2019-siri-privacy-suit-second-payments-are-arriving?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
