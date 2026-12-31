@@ -134,9 +134,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 6️⃣ [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)
- - 😝 [That would be awkward](http://9gag.com/gag/a3GYDY8)
- - 👉 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)<!-- MEMES:END -->
+ - 6️⃣ [Educational](http://9gag.com/gag/aRLQd8q)
+ - 😝 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)
+ - 👉 [That would be awkward](http://9gag.com/gag/a3GYDY8)<!-- MEMES:END -->
 
 --- 
 
