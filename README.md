@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Anthropic&#39;s Rahul Patil apologizes for &quot;two privacy incidents&quot; and lists privacy measures, including audits of vendors and Anthropic&#39;s data collection practices &lpar;@anthropicai&rpar;](https://www.techmeme.com/261231/p27#a261231p27)
- - [Analysis: WhatsApp for Mac can compile a history of a user&#39;s relationships with others without reading messages; one analytics record has 198 fields per chat &lpar;Symbolic Software&rpar;](https://www.techmeme.com/261231/p26#a261231p26)
- - [DNI Jay Clayton says the signatories of the White House&#39;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety &lpar;Ashley Gold/Semafor&rpar;](https://www.techmeme.com/261231/p25#a261231p25)<!-- TECH:END -->
+ - [What happens when you disable System Integrity Protection on a Mac](https://appleinsider.com/articles/27/01/01/what-happens-when-you-disable-system-integrity-protection-on-a-mac?utm_source=rss)
+ - [Apple&#39;s M5 MacBook Air drops to $999, save up to $299 for 2027](https://appleinsider.com/articles/27/01/01/apples-m5-macbook-air-drops-to-999-save-up-to-299-for-2027?utm_source=rss)
+ - [Unofficial eGPU support for Apple Silicon Macs has arrived, with caveats](https://appleinsider.com/articles/27/01/01/unofficial-egpu-support-for-apple-silicon-macs-has-arrived-with-caveats?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
