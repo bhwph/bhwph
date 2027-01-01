@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta &lpar;Zac Hall/9to5Mac&rpar;](https://www.techmeme.com/261231/p21#a261231p21)
- - [Data Centers Are Still Getting Approved Despite Voters’ November Rebukes](https://www.cnet.com/news/politics/what-election-data-centers-lame-duck-interim/)
- - [Hackers are evolving unfinished iPhone malware on compromised websites](https://appleinsider.com/articles/26/12/31/hackers-are-evolving-unfinished-iphone-malware-on-compromised-websites?utm_source=rss)<!-- TECH:END -->
+ - [Anthropic&#39;s Rahul Patil apologizes for &quot;two privacy incidents&quot; and lists privacy measures, including audits of vendors and Anthropic&#39;s data collection practices &lpar;@anthropicai&rpar;](https://www.techmeme.com/261231/p27#a261231p27)
+ - [Analysis: WhatsApp for Mac can compile a history of a user&#39;s relationships with others without reading messages; one analytics record has 198 fields per chat &lpar;Symbolic Software&rpar;](https://www.techmeme.com/261231/p26#a261231p26)
+ - [DNI Jay Clayton says the signatories of the White House&#39;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety &lpar;Ashley Gold/Semafor&rpar;](https://www.techmeme.com/261231/p25#a261231p25)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
