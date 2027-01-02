@@ -127,9 +127,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [What happens when you disable System Integrity Protection on a Mac](https://appleinsider.com/articles/27/01/01/what-happens-when-you-disable-system-integrity-protection-on-a-mac?utm_source=rss)
- - [Apple&#39;s M5 MacBook Air drops to $999, save up to $299 for 2027](https://appleinsider.com/articles/27/01/01/apples-m5-macbook-air-drops-to-999-save-up-to-299-for-2027?utm_source=rss)
- - [Unofficial eGPU support for Apple Silicon Macs has arrived, with caveats](https://appleinsider.com/articles/27/01/01/unofficial-egpu-support-for-apple-silicon-macs-has-arrived-with-caveats?utm_source=rss)<!-- TECH:END -->
+ - [Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 &lpar;Robert D. McFadden/New York Times&rpar;](https://www.techmeme.com/270101/p18#a270101p18)
+ - [Tech analyst Dan Wang reflects on becoming &quot;illegible&quot; to AI, resisting the handover of power to AI, China&#39;s tech boom amid a weak economy, US dynamism, more &lpar;Dan Wang&rpar;](https://www.techmeme.com/270101/p17#a270101p17)
+ - [Google quietly hikes Pixel 11 prices by up to $350!](https://www.androidauthority.com/google-pixel-11-price-hike-january-2027-3751268/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
